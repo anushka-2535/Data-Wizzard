@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+motor
+passlib[bcrypt]
+pydantic[email]
+python-multipart
+scikit-learn
+numpy
+google-generativeai
+python-dotenv
